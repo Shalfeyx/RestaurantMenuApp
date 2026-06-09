@@ -13,6 +13,22 @@
       "PackagePath": "staticwebassets/favicon.ico"
     },
     {
+      "Id": "/home/shalfey/GaussianElimination/RestaurantMenuApp/wwwroot/images/restaurants/10c7fc91-90e2-4b60-a266-1934345ed5ac.webp",
+      "PackagePath": "staticwebassets/images/restaurants/10c7fc91-90e2-4b60-a266-1934345ed5ac.webp"
+    },
+    {
+      "Id": "/home/shalfey/GaussianElimination/RestaurantMenuApp/wwwroot/images/restaurants/4ddc7c55-31eb-4556-800d-fe0e8ef3feac.jpg",
+      "PackagePath": "staticwebassets/images/restaurants/4ddc7c55-31eb-4556-800d-fe0e8ef3feac.jpg"
+    },
+    {
+      "Id": "/home/shalfey/GaussianElimination/RestaurantMenuApp/wwwroot/images/restaurants/7076e52c-8a6a-4a3e-a08d-cfd2d5cc4791.webp",
+      "PackagePath": "staticwebassets/images/restaurants/7076e52c-8a6a-4a3e-a08d-cfd2d5cc4791.webp"
+    },
+    {
+      "Id": "/home/shalfey/GaussianElimination/RestaurantMenuApp/wwwroot/images/restaurants/83e02111-9c03-44d6-89a9-22b777b55226.webp",
+      "PackagePath": "staticwebassets/images/restaurants/83e02111-9c03-44d6-89a9-22b777b55226.webp"
+    },
+    {
       "Id": "/home/shalfey/GaussianElimination/RestaurantMenuApp/wwwroot/js/site.js",
       "PackagePath": "staticwebassets/js/site.js"
     },

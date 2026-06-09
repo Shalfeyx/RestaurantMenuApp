@@ -1,22 +1,50 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
 body {
-  margin-bottom: 60px;
+    /* Базовый градиент (широкий, чтобы было что двигать) */
+    background: linear-gradient(270deg, 
+        #667eea, 
+        #764ba2, 
+        #f093fb, 
+        #f5576c, 
+        #4facfe, 
+        #00f2fe);
+    background-size: 400% 400%;  /* Увеличиваем размер, чтобы анимация перемещала фон */
+    animation: gradientShift 15s ease infinite;  /* 15 секунд на цикл, плавно и бесконечно */
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Ключевые кадры анимации — плавное перемещение фона */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Контейнер с полупрозрачным фоном, чтобы контент читался */
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(2px);  /* лёгкое размытие заднего фона */
+}
+
+/* Карточки и другие элементы остаются как есть */
+.card {
+    transition: transform 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
 }

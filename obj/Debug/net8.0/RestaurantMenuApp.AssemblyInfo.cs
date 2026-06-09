@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestaurantMenuApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9c6413fb2c920e0014116f0e71f2921aa8458c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1a487a045495b6460a68a9a6b32d628ba126785")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestaurantMenuApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestaurantMenuApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
